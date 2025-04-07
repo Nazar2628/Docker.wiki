@@ -30,5 +30,5 @@ As a final step, we need to visit this [link](https://docs.docker.com/desktop/se
  
 To check whether docker is installed or not, open cmd and type docker
  
-![image](https://github.com/user-attachments/assets/b8d9c039-0349-4ec7-9c2b-ec7c551412a4)
+![image](https://github.com/user-attachments/assets/fcba7fd1-8f3b-4ed1-9b04-3e6f1fa18a42)
  
