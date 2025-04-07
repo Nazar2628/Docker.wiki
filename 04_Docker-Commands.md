@@ -85,7 +85,7 @@ docker create <image_name>
 
 Creates a container from the specified image but does not start it.
  
-![image](https://github.com/user-attachments/assets/daeeaf7b-179b-4e47-8ecd-d5958d922127)
+![image](https://github.com/user-attachments/assets/902dcf15-ab8b-41a4-9676-892c90caa88b)
  
 ### Start a Stopped Container  
 
