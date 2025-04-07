@@ -45,7 +45,7 @@ docker pull <image_name>
 
 Downloads the specified image from Docker Hub.
  
-![image](https://github.com/user-attachments/assets/4e5b25ab-a2b0-49fc-8a65-e275db84ef5b)
+![image](https://github.com/user-attachments/assets/f0668b5b-d92b-464e-80f5-3e02ae4446d1)
  
 ## 3. Inspecting and Listing Images  
 
