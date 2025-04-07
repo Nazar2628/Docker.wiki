@@ -134,7 +134,7 @@ docker ps
 
 Displays currently running containers.
  
-![image](https://github.com/user-attachments/assets/822fb7e5-2329-48d9-af50-498ba8544900)
+![image](https://github.com/user-attachments/assets/3f936f0f-a54b-4a90-9774-7e2930468ded)
  
 ### List All Containers (Including Stopped Ones)  
 
@@ -146,7 +146,7 @@ docker ps -a
 
 Shows all containers, including stopped ones.
  
-![image](https://github.com/user-attachments/assets/03e7163d-bb16-4763-8281-09845fa0ea20)
+![image](https://github.com/user-attachments/assets/a42b489a-1875-4c2a-97a6-1afdf93b0e7d)
  
 ### Kill a Running Container  
 
@@ -158,7 +158,7 @@ docker kill <container_id>
 
 Forcefully stops a running container.
  
-![image](https://github.com/user-attachments/assets/1aeca3bc-3aa5-4b9a-a3d2-439baac497f4)
+![image](https://github.com/user-attachments/assets/b96c6c52-6c15-4f77-b94e-f0b871478980)
  
 ### Execute a Command in a Running Container  
 
@@ -181,8 +181,7 @@ docker rm <container_id>
 ```
 
 Deletes a stopped container.
- 
-![image](https://github.com/user-attachments/assets/a052d1fa-304d-439d-9409-025dc716d1a3)
+![image](https://github.com/user-attachments/assets/c70e159e-34db-4cb8-a0f6-0ac20fd5b35d)
  
 ### Remove an Image  
 
@@ -194,7 +193,7 @@ docker rmi <image_name>
 
 Deletes a Docker image from the local system.
  
-![image](https://github.com/user-attachments/assets/e2d024c2-2e56-4122-a752-370280cec22d)
+![image](https://github.com/user-attachments/assets/6052aec8-b555-475c-ab2a-b2eb277384fd)
  
 This guide provides a quick reference for essential Docker commands used for managing images and containers.
  
