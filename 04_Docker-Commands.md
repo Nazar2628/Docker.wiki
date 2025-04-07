@@ -122,7 +122,7 @@ docker run <image_name>
 
 Creates and starts a container from the specified image.
  
-![image](https://github.com/user-attachments/assets/1233095e-e2d1-41d2-a9bd-582a0d78bd14)
+![image](https://github.com/user-attachments/assets/f9b843c9-3745-4052-bb18-f7cff139617a)
  
 ### List Running Containers  
 
