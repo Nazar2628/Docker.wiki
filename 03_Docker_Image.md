@@ -29,7 +29,7 @@ Use the following command to pull an image:
 docker pull <image_name>:<tag>
 ```
  
-![image](https://github.com/user-attachments/assets/4e5b25ab-a2b0-49fc-8a65-e275db84ef5b)
+![image](https://github.com/user-attachments/assets/0b89362a-acd7-4d31-b57a-48ab86223411)
  
 ### 4. Verify the Downloaded Image
 Check if the image has been pulled successfully:
