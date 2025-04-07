@@ -11,8 +11,6 @@ Docker volumes are used to persist data generated and used by Docker containers.
 docker volume create testvol1
 
 ```
-
-![image](https://github.com/user-attachments/assets/a962b397-5597-4eb4-9874-a84d5c264bb7)
  
 ### List all Docker volumes:
 
@@ -22,7 +20,6 @@ docker volume ls
 
 ```
 
-![image](https://github.com/user-attachments/assets/de73492d-766f-4bf7-8e0a-e26cd23a985e)
  
 ### Inspect a specific volume:
 
@@ -32,7 +29,6 @@ docker volume inspect testvol1
 
 ```
 
-![image](https://github.com/user-attachments/assets/74f8e86f-6741-4a02-a170-4812b8ab9560)
  
 Here if we observe in image, mountpoint is there which is the default location of volumes
  
@@ -48,9 +44,6 @@ docker run -it --name=srv01 --mount source=testvol1,destination=/data nginx
 
 Here we are mounting the existing volume into data folder of srv01 container
  
-![image](https://github.com/user-attachments/assets/4d371271-8561-47a1-9960-e28c1af6e145)
-
-![image](https://github.com/user-attachments/assets/9ed97443-963c-41cc-8976-68b82c247050)
  
 ### Using `-v` flag:
 
