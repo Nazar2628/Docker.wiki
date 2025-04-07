@@ -59,7 +59,7 @@ docker inspect <image_name>
 
 Displays detailed information about the image.
  
-![image](https://github.com/user-attachments/assets/8df3f1a3-9af9-49e0-995d-bb983a6a817c)
+![image](https://github.com/user-attachments/assets/157de5d5-0503-4743-8e84-087610bb9560)
  
 ### List Downloaded Images  
 
