@@ -97,8 +97,7 @@ docker start <container_id>
 
 Starts an existing container.
  
-![image](https://github.com/user-attachments/assets/d1338ff7-c6fa-4ccb-a2ab-b165c50243e5)
- 
+![image](https://github.com/user-attachments/assets/65b4279b-0261-4d18-8f18-943888a890f5) 
 ### Stop a Running Container  
 
 ```sh
