@@ -54,7 +54,7 @@ Check if the image has been pulled successfully:
  
 When we pull a Docker image, we see multiple components getting downloaded. These components are called **layers**.
  
-![image](https://github.com/user-attachments/assets/661d5b77-54ac-4467-b925-2c301825d5ec)  
+![image](https://github.com/user-attachments/assets/f7b67d59-bb3d-436d-aa62-bdc09ba52383)
  
 Each **layer** represents a **part of the image's filesystem** and may contain changes from previous versions of the image.  
  
