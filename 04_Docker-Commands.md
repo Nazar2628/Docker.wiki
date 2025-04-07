@@ -10,7 +10,7 @@ docker --version
 
 Displays the installed Docker version.
  
-![image](https://github.com/user-attachments/assets/c7305117-db4d-45bc-b7a8-fdd283f098be)
+![image](https://github.com/user-attachments/assets/79ec62dc-a407-47ba-9f90-f2382b27d39c)
  
 ### Login to Docker Hub  
 
