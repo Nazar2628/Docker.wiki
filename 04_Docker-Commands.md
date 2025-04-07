@@ -71,7 +71,7 @@ docker images
 
 Shows all downloaded images on the local system.
  
-![image](https://github.com/user-attachments/assets/0c8f770b-9e8c-43fa-b398-0ac2a9608fb6)
+![image](https://github.com/user-attachments/assets/d82279bf-3bde-4639-818a-34caf04067e5)
  
 ## 4. Creating and Managing Containers  
 
