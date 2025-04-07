@@ -34,8 +34,7 @@ docker search <image_name>
 
 Lists available images related to the specified name.
  
-![image](https://github.com/user-attachments/assets/b3bd9b5a-01a6-4bd7-9790-02a9cddc16ab)
- 
+![image](https://github.com/user-attachments/assets/3c5c4b77-47b9-413b-b07d-0c259286858c) 
 ### Pull an Image from Docker Hub  
 
 ```
