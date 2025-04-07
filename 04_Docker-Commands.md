@@ -108,7 +108,7 @@ docker stop <container_id>
 
 Stops a running container gracefully.
  
-![image](https://github.com/user-attachments/assets/26af94f8-1110-4bb5-9ade-5acf2c171331)
+![image](https://github.com/user-attachments/assets/eb86d952-6ef2-4f93-853e-50b29f84d075)
  
 ## 5. Running and Managing Containers  
 
